@@ -7,7 +7,7 @@
 
 # Audit finding F-DKR-07: base image pinned by digest for reproducibility.
 # Refresh via Dependabot (ecosystem: docker).
-FROM ubuntu:24.04@sha256:cdb5fd928fced577cfecf12c8966e830fcdf42ee481fb0b91904eeddc2fe5eff
+FROM ubuntu:24.04@sha256:b7521181b30c566b297c6b60a0a59124213353c05552c67c76285ffef2866486
 
 LABEL maintainer="James Bloom <jamesdbloom@gmail.com>"
 
