@@ -22,7 +22,7 @@
 ARG source=download
 
 # build image — downloads release artifacts from Sonatype
-FROM alpine:3.24 AS download
+FROM alpine:3.25@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc AS download
 
 # Optional: trust a corporate root CA before `apk add`. The build context contains
 # ca-bundle.pem (empty in CI, populated locally behind a TLS-inspecting proxy).
@@ -47,7 +47,7 @@ RUN wget --max-redirect=10 -O mockserver-netty-jar-with-dependencies.jar "$REPOS
     && echo "$(cat /tmp/expected.sha256)  mockserver-netty-jar-with-dependencies.jar" | sha256sum -c -
 
 # build image — copies JAR from context
-FROM alpine:3.24 AS copy
+FROM alpine:3.25@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc AS copy
 COPY mockserver-netty-jar-with-dependencies.jar .
 
 FROM ${source} AS intermediate

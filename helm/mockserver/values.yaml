@@ -292,7 +292,7 @@ webhook:
   # Sidecar injection configuration (what gets injected into target pods)
   sidecar:
     # image: ""                  # defaults to <image.repository>/mockserver:mockserver-<appVersion>
-    iptablesImage: "alpine:3.19"
+    iptablesImage: "alpine:3.25@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc"
     serverPort: 1080
     redirectPorts: "80,443"
     runAsUser: 65534
