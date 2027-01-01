@@ -1,7 +1,7 @@
 version: "2.4"
 services:
   mockServer:
-    image: mockserver/mockserver:mockserver-snapshot
+    image: mockserver/mockserver:mockserver-snapshot@sha256:dcea689dfaddb1c726740a2f7696d810f414c027e0c087c005b9f1f390c17849
     ports:
       - 1080:1080
     environment:
